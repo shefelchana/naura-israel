@@ -11,88 +11,141 @@
 <meta property="og:image" content="https://shefelchana.github.io/naura-israel/og.png">
 <meta property="og:url" content="https://shefelchana.github.io/naura-israel/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Манифест закрытого чата сообщества в Telegram: кто мы и зачем, миссия и видение, с чем приходят — сценарии запросов, почему через знакомых, как попасть и как мы идём вместе, ценности с раскрывающимися примерами, как участвовать, правила и принцип трёх «С» с примерами нарушений. Светлая страница с иллюстрацией сети знакомств.">
+<meta name="claude:search" content="Манифест сообщества Naura Israel — закрытого чата в Telegram: для кого, как идёт запрос в виде переписки, примеры запросов со значками, Naura Meets, чат и Naura Graph схемой, как попасть, первые шаги, ценности и правила с раскрывающимися блоками, кнопка написать Ане. Светлая страница, удобная для телефона.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:light-dark(#f4f3f1,#0b0b0b);--paper:light-dark(#fdfdfc,#1c1c1a);--ink:light-dark(#0b0b0b,#f4f3f1);--soft:light-dark(#62615d,#c4c3bd);--sea:light-dark(#8642ff,#a77bff);--seaBg:light-dark(#eae8e3,#1c1c1a);--tint:light-dark(#eee3ff,#2a2140);--sun:#8642ff;--line:light-dark(#d8d0c2,#3a3a36);--ok:light-dark(#0b7a4b,#6fd3a2);--no:light-dark(#ad6248,#ff9f80)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#f4f3f1;--paper:#fdfdfc;--ink:#0b0b0b;--soft:#4d4c48;--sea:#8642ff;--deep:#6327cc;--seaBg:#eae8e3;--tint:#eee3ff;--line:#d8d0c2;--sun:#8642ff;--ok:#0b7a4b;--no:#ad6248}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1100px;margin:0 auto}
-h1{font-size:clamp(40px,6vw,64px);line-height:1.02;font-weight:700;letter-spacing:-.03em;margin:0 0 16px}
-h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin:0 0 20px}
-h3{font-size:20px;margin:0 0 6px}
+h1{font-size:clamp(44px,6vw,64px);line-height:1.02;font-weight:700;letter-spacing:-.03em;margin:0 0 14px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:0 0 18px}
+h3{font-size:19px;margin:0 0 6px;line-height:1.3}
 p{margin:0 0 12px;max-width:68ch}
 .lead{font-size:clamp(18px,2vw,21px);color:var(--soft)}
-.hero{background:var(--bg)}.logo{display:block;width:150px;height:auto;margin-bottom:28px}.eyebrow{display:inline-block;background:var(--tint);color:#6327cc;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:6px 14px;margin:0 0 14px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
-.hero svg{width:100%;height:auto;display:block}
-.draft{display:inline-block;font-size:14px;background:var(--sun);color:#1b1200;border-radius:99px;padding:3px 12px;margin-bottom:18px}
-nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:15px}
-nav a{color:var(--sea);font-weight:500}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
-.step{border-top:4px solid var(--sea);padding-top:12px}
-.step b{display:block;font-size:34px;color:var(--sea);line-height:1}
-.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
-.val{background:var(--paper);border-radius:28px;padding:24px}
-.val .ic{width:44px;height:44px;border-radius:12px;background:var(--sea);display:grid;place-items:center;margin-bottom:12px}
-.val .ic svg{width:24px;height:24px;stroke:var(--bg);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.logo{display:block;width:140px;height:auto;margin-bottom:24px}
+.eyebrow{display:inline-block;background:var(--tint);color:var(--deep);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:6px 14px;margin:0 0 14px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+.hero svg.net{width:100%;height:auto;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px;padding:0;list-style:none}
+.chips li{display:flex;align-items:center;gap:8px;background:var(--paper);border-radius:99px;padding:8px 14px 8px 10px;font-size:15px;font-weight:600}
+.chips svg,.si svg,.flow svg,.ic svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chips svg{width:20px;height:20px;color:var(--sea)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:14px 22px;font-size:17px}
+.btn .dot{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sea)}
+.btn .dot svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:none;justify-content:center;box-shadow:0 8px 24px rgba(11,11,11,.18);opacity:0;pointer-events:none;transition:opacity .2s}.sticky.on{opacity:1;pointer-events:auto}
+nav.pills{position:sticky;top:0;z-index:15;background:rgba(244,243,241,.94);backdrop-filter:blur(8px);padding:10px max(5vw,16px);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav.pills::-webkit-scrollbar{display:none}
+nav.pills a{flex:none;text-decoration:none;color:var(--ink);background:var(--paper);border-radius:99px;padding:7px 14px;font-size:14px;font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:10px}
+.num{background:var(--paper);border-radius:24px;padding:20px}
+.num b{display:block;font-size:clamp(34px,4vw,44px);line-height:1;color:var(--sea);margin-bottom:8px;letter-spacing:-.02em}
+.num p{font-size:15px;margin:0;color:var(--soft)}
+.tg{max-width:560px;display:flex;flex-direction:column;gap:10px;margin:6px 0 8px}
+.msg{max-width:86%;border-radius:20px;padding:10px 14px;font-size:16px;line-height:1.45;position:relative}
+.msg small{display:block;font-size:12px;font-weight:700;color:var(--deep);margin-bottom:2px}
+.msg.me{align-self:flex-end;background:var(--tint);border-bottom-right-radius:6px}
+.msg.them{align-self:flex-start;background:var(--paper);border-bottom-left-radius:6px}
+.msg.sys{align-self:center;background:transparent;color:var(--soft);font-size:14px;padding:2px 10px;text-align:center}
+.tag{color:var(--deep);font-weight:700}
+.scen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:8px}
+.sc{background:var(--paper);border-radius:22px;padding:16px 18px}
+.si{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--tint);color:var(--sea);margin-bottom:10px}
+.si svg{width:22px;height:22px}
+.sc i{font-style:normal;font-size:12px;font-weight:700;color:var(--deep);display:block;margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
+.sc p{margin:0;font-size:16px;hyphens:none}
+details.more{margin-top:12px}
+details.more>summary,details.fold>summary{list-style:none;cursor:pointer;font-weight:700;color:var(--deep);display:inline-flex;align-items:center;gap:8px;background:var(--tint);border-radius:99px;padding:9px 16px}
+details.more>summary::-webkit-details-marker,details.fold>summary::-webkit-details-marker{display:none}
+details.more[open]>summary .pl,details.fold[open]>summary .pl{transform:rotate(45deg)}
+summary .pl{display:inline-block;transition:transform .2s;font-size:20px;line-height:1}
+details.more .scen{margin-top:12px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr) 36px minmax(0,1fr);align-items:stretch;gap:8px;margin:8px 0 18px}
+.fl{background:var(--paper);border-radius:24px;padding:18px}
+.fl.mid{background:var(--tint)}
+.fl .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--sea);color:#fff;margin-bottom:10px}
+.fl .ic svg{width:24px;height:24px}
+.fl b{display:block;font-size:18px}
+.fl span{font-size:15px;color:var(--soft)}
+.fl em{font-style:normal;font-size:12px;font-weight:700;color:var(--deep);display:block;margin-top:6px}
+.ar{display:grid;place-items:center;color:var(--sea)}
+.ar svg{width:28px;height:28px}
+.story{font-size:15px;color:var(--soft);margin-top:-4px}
+.mv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:18px}
+.mv div{background:var(--paper);border-radius:22px;padding:18px 20px}
+.mv i{font-style:normal;font-size:12px;font-weight:700;color:var(--deep);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.mv p{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.check{list-style:none;padding:0;margin:0 0 12px}
+.check li{padding:6px 0 6px 34px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:10px;width:20px;height:20px;border-radius:6px;background:var(--sea)}
+.check li::after{content:"";position:absolute;left:6px;top:13px;width:6px;height:10px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.startbox{background:var(--tint);border-radius:28px;padding:26px}
+ol.rules{padding-left:22px;margin:0}ol.rules li{margin-bottom:10px}ol.rules li::marker{color:var(--sea);font-weight:700}
+.ladder{display:flex;flex-direction:column;gap:10px}
+.step2{background:var(--paper);border-radius:20px;padding:14px 18px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.step2 .n{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--deep);font-weight:800}
+.step2.s2 .n{background:#d9c7ff}.step2.s3 .n{background:var(--sea);color:#fff}
+.step2 b{display:block}
+.step2 span{font-size:15px;color:var(--soft)}
+.vals2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;align-items:start}
+.val{background:var(--paper);border-radius:24px}
+details.val summary{list-style:none;cursor:pointer;padding:18px 20px;display:grid;grid-template-columns:44px minmax(0,1fr) 24px;gap:14px;align-items:center}
+details.val summary::-webkit-details-marker{display:none}
+.val .ic{width:44px;height:44px;border-radius:12px;background:var(--sea);display:grid;place-items:center}
+.val .ic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+details.val summary h3{margin:0}
+details.val summary p{margin:2px 0 0;font-size:16px;color:var(--soft)}
+details.val summary .pl{font-size:24px;color:var(--sea);font-weight:700;transition:transform .2s}
+details.val[open] summary .pl{transform:rotate(45deg)}
+details.val .body{padding:0 20px 20px}
 .ex{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--bg);font-size:15px}
 .ex.ok{border-left:4px solid var(--ok)}.ex.no{border-left:4px solid var(--no)}
 .ex span{font-weight:700;display:block;font-size:13px}
 .ok span{color:var(--ok)}.no span{color:var(--no)}
-.note{font-size:14px;color:var(--soft);margin-top:14px}
-.check{list-style:none;padding:0;margin:0 0 12px}
-.check li{padding:6px 0 6px 34px;position:relative}
-.check li::before{content:"";position:absolute;left:0;top:10px;width:20px;height:20px;border-radius:6px;background:var(--sea)}
-.check li::after{content:"";position:absolute;left:6px;top:13px;width:6px;height:10px;border:solid var(--bg);border-width:0 3px 3px 0;transform:rotate(45deg)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
-ol.rules{padding-left:22px;margin:0}ol.rules li{margin-bottom:10px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 10px}
-.c{border-radius:16px;padding:16px;color:#fff}
-.c b{display:block;font-size:22px}
-.c{border-radius:24px}.c1{background:#8642ff}.c2{background:#ad6248}.c3{background:#0b0b0b}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.why .big{display:block;font-size:clamp(30px,4vw,44px);line-height:1.05;color:var(--sea);margin-bottom:6px}.startbox{background:var(--tint);color:var(--ink);border-radius:28px;padding:28px}.startbox h2,.startbox h3{color:var(--ink)}.startbox li::marker{color:var(--sea);font-weight:700}.nolist{padding-left:20px;margin:0 0 12px}.nolist li{margin-bottom:6px}.three.v{grid-template-columns:minmax(0,1fr)}
-.three-col{grid-template-columns:repeat(3,minmax(0,1fr))}.startbox ol{padding-left:20px;margin:0}
-.foot{background:#0b0b0b;color:#fff;text-align:left}
-.foot h2{color:#fff;margin:0}
-.foot p{color:#c4c3bd;margin-top:10px}
-.tags code{background:var(--tint);padding:2px 8px;border-radius:6px;font-family:inherit;color:var(--sea);font-weight:500}
-@media(max-width:760px){.three-col{grid-template-columns:minmax(0,1fr)}.why{grid-template-columns:minmax(0,1fr)}.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:minmax(0,1fr)}}
-.scen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
-.sc{background:var(--paper);border-radius:24px;padding:18px 20px}
-.sc i{font-style:normal;font-size:13px;font-weight:700;color:var(--sea);display:block;margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em}
-.sc p{margin:0;font-size:16px}
-.sc.give{background:var(--tint)}
-details.val{padding:0}
-details.val summary{list-style:none;cursor:pointer;padding:22px 24px;display:grid;grid-template-columns:44px minmax(0,1fr) 24px;gap:14px;align-items:center}
-details.val summary::-webkit-details-marker{display:none}
-details.val summary .ic{margin:0}
-details.val summary h3{margin:0}
-details.val summary p{margin:2px 0 0;font-size:15px;color:var(--soft)}
-details.val summary .pl{font-size:24px;color:var(--sea);font-weight:700;transition:transform .2s}
-details.val[open] summary .pl{transform:rotate(45deg)}
-details.val .body{padding:0 24px 22px}
-.vals2{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
-.rulesband{background:var(--bg);color:var(--ink)}
-.rulesband h2,.rulesband h3{color:var(--ink)}
-.rulesband .lead{color:var(--soft)}
-.ccards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:10px 0 28px}
-.cc{border-radius:28px;padding:24px;color:#fff;min-height:170px;display:flex;flex-direction:column;gap:8px}
-.cc .n{font-size:44px;font-weight:800;line-height:1;opacity:.9}
-.cc b{font-size:24px}
-.cc1{background:#8642ff}.cc2{background:#ad6248}.cc3{background:#0b0b0b;color:#fdfdfc}
-.nos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
-.no2{background:var(--paper);border-radius:22px;padding:18px 20px;border-left:5px solid var(--sea)}
-.no2 h3{font-size:18px;margin:0 0 6px}
-.no2 q{display:block;color:var(--soft);font-size:15px;margin-bottom:8px;quotes:"«" "»"}
-.no2 q.d{quotes:none}.no2 .act{font-size:15px;color:#6327cc;font-weight:600}
-.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
-.side ul{padding-left:20px;margin:0}.side li{margin-bottom:6px;color:var(--ink)}
-@media(max-width:760px){.ccards,.side{grid-template-columns:minmax(0,1fr)}.cc{min-height:0}.scen{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sc{padding:14px;border-radius:20px}.sc p{font-size:14px}.sc i{font-size:11px}}
+.sss{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 18px}
+.s3{border-radius:22px;padding:16px 18px}
+.s3 .n{font-size:30px;font-weight:800;line-height:1}
+.s3 b{display:block;font-size:19px;margin:6px 0 2px}
+.s3 span{font-size:15px}
+.s3.a{background:var(--tint);color:var(--ink)}.s3.b{background:#c9adff;color:var(--ink)}.s3.c{background:var(--sea);color:#fff}
+.folds{display:flex;flex-direction:column;gap:10px}
+details.fold{background:var(--paper);border-radius:22px;padding:6px}
+details.fold>summary{background:transparent;color:var(--ink);padding:12px 14px;width:100%;justify-content:space-between}
+details.fold>summary .pl{color:var(--sea)}
+details.fold .in{padding:0 16px 14px}
+.no2{border-left:4px solid var(--sea);padding:8px 0 8px 14px;margin-bottom:10px}
+.no2 b{display:block}
+.no2 q{display:block;color:var(--soft);font-size:15px;quotes:"«" "»"}.no2 q.d{quotes:none}
+.no2 .act{font-size:15px;color:var(--deep);font-weight:600}
+.in ul{padding-left:20px;margin:0}.in li{margin-bottom:6px}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+.foot{background:var(--tint)}
+.foot h2{margin-bottom:8px}
+@media(max-width:760px){
+body{font-size:16px}
+.hero .wrap,.two,.mv{grid-template-columns:minmax(0,1fr)}
+.hero svg.net{max-width:420px;margin:0 auto}
+.nums{grid-template-columns:minmax(0,1fr);gap:8px}
+.num{padding:14px 16px}
+.num b{font-size:30px;margin-bottom:6px}
+.scen{grid-template-columns:minmax(0,1fr)}
+.sc{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:12px;padding:14px}
+.sc .si{grid-row:span 2;margin:0}
+.sc p{font-size:15px}
+.flow{grid-template-columns:minmax(0,1fr);gap:6px}
+.ar{transform:rotate(90deg);height:26px}
+.sss{grid-template-columns:minmax(0,1fr);gap:8px}
+.s3{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:10px;padding:12px 16px}
+.s3 .n{grid-row:span 2;font-size:28px}
+.s3 b{margin:0;font-size:17px}
+.sticky{display:flex}
+.btn.top{width:100%;justify-content:center}
+}
 </style>
 </head>
 <body>
@@ -104,9 +157,14 @@ details.val .body{padding:0 24px 22px}
 <p class="eyebrow">Манифест сообщества</p>
 <h1>Naura Israel</h1>
 <p class="lead">В новом месте своих мало. Мы собираемся, чтобы у каждого в Израиле быстрее появлялись свои. Через тех, кому доверяем.</p>
-<nav aria-label="Разделы"><a href="#about">Для кого</a><a href="#cases">С чем приходят</a><a href="#join">Как попасть</a><a href="#part">Как участвовать</a><a href="#values">Ценности</a><a href="#rules">Правила</a></nav>
+<ul class="chips">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Закрытый чат в Telegram</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c3 0 6 1.8 6 5"/></svg>Находим своих через знакомых</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h10v17"/><path d="M4 21h16"/><circle cx="13" cy="12" r=".8"/></svg>Вход по заявке</li>
+</ul>
+<a class="btn top" href="https://t.me/shefel?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20%D1%81%20%D0%BC%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82%D0%B0%20Naura%20Israel">Написать Ане в Telegram <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </div>
-<svg viewBox="0 0 520 380" role="img" aria-label="Схема: ты, твой знакомый и нужный человек, связанные линиями среди других людей">
+<svg class="net" viewBox="0 0 520 380" role="img" aria-label="Схема: ты, твой знакомый и нужный человек, связанные линиями среди других людей">
 <g stroke="var(--line)" stroke-width="2">
 <line x1="90" y1="260" x2="170" y2="120"/><line x1="90" y1="260" x2="60" y2="110"/><line x1="170" y1="120" x2="300" y2="70"/><line x1="300" y1="200" x2="430" y2="300"/><line x1="300" y1="70" x2="440" y2="120"/><line x1="170" y1="120" x2="210" y2="320"/><line x1="440" y1="120" x2="470" y2="230"/><line x1="60" y1="110" x2="170" y2="120"/><line x1="210" y1="320" x2="300" y2="200"/>
 </g>
@@ -124,51 +182,66 @@ details.val .body{padding:0 24px 22px}
 </div>
 </header>
 
+<nav class="pills" aria-label="Разделы"><a href="#about">Для кого</a><a href="#how">Как это работает</a><a href="#cases">Примеры</a><a href="#who">Кто мы</a><a href="#join">Как попасть</a><a href="#part">Как участвовать</a><a href="#values">Ценности</a><a href="#rules">Правила</a></nav>
+
 <section class="band" id="about">
-<div class="wrap two">
-<div>
+<div class="wrap">
 <h2>Для кого это</h2>
+<div class="two">
 <p>Здесь встречаются двое. Первый давно в Израиле, его хорошо знают в своей сфере. Второй ищет своих там, где пока никого не знает.</p>
 <p>Часто это один и тот же человек: юрист с сильным кругом, который ничего не знает про стартапы. Ты помогаешь в своей сфере, тебе помогают в чужой.</p>
-<p>Своими мы называем тех, к кому можно прийти с вопросом и кому можно доверять. Репетитор, у которого занимался друг. Бухгалтер, с которым работал коллега. Няня, которую хвалят соседи.</p>
 </div>
-<div>
-<h2>Кто мы</h2>
-<p><b>Мы команда Науры:</b> Илья, Руслан и Аня. Заявки принимает Аня. Делаем Naura Meets: он знакомит с новыми людьми. И Naura Graph: там твои люди собраны вместе, и нужного человека можно найти через знакомых. Naura Israel — место, где это работает вживую. В чате знакомят свои: незнакомых напрямую не сводим.</p>
-<p><b>Наша миссия:</b> помогаем каждому находить нужных людей через тех, кому он доверяет.</p>
-<p><b>Наше видение:</b> мир, в котором человеку можно доверять, потому что за него ручаются свои.</p>
-<p><b>Как мы работаем с участниками.</b> С каждым говорим как с самым важным клиентом. Знакомимся, помогаем войти и найти первых своих.</p>
+<h3 style="margin-top:26px">Почему через знакомых</h3>
+<div class="nums">
+<div class="num"><b>3,74</b><p>посредника в среднем между двумя людьми в Facebook (данные 2011 года, около 721 млн пользователей). Нужен тот, кто подскажет путь.</p></div>
+<div class="num"><b>20 млн+</b><p>человек проверил LinkedIn: новую работу чаще помогали найти не близкие друзья, а знакомые, с которыми у тебя несколько общих знакомых. Особенно в цифровых отраслях.</p></div>
 </div>
+<p style="margin-top:14px;font-weight:600">Не стыдно просить. Спрашивай прямо, для этого чат и собран.</p>
 </div>
 </section>
 
-<section class="band" id="cases" style="background:var(--seaBg)">
+<section class="band" id="how" style="background:var(--seaBg)">
+<div class="wrap">
+<h2>Как это работает</h2>
+<p class="lead">Один запрос в чате, от начала до конца.</p>
+<div class="tg">
+<div class="msg me"><small>Ты</small><span class="tag">#запрос</span> Ищу репетитора по ивриту к экзамену в ульпане. Хочу того, у кого кто-то из вас занимался</div>
+<div class="msg them"><small>Участник</small>Я полгода занималась у своей учительницы. Спрошу, есть ли у неё место</div>
+<div class="msg sys">Учительница согласна. Вас знакомят в личке</div>
+<div class="msg me"><small>Ты</small>Нашлось, спасибо!</div>
+</div>
+<p class="note">Так другие видят, что здесь помогают. Все примеры на странице придуманы для понятности, это не реальные случаи.</p>
+</div>
+</section>
+
+<section class="band" id="cases">
 <div class="wrap">
 <h2>С чем сюда приходят</h2>
 <p class="lead">Запрос начинается с тега #запрос. Чем конкретнее, тем быстрее найдётся человек.</p>
-<div class="scen">
-<div class="sc"><i>Здоровье</i><p>«Ищу логопеда в Хайфе, который работает с детьми-билингвами»</p></div>
-<div class="sc"><i>Документы и деньги</i><p>«Нужен бухгалтер, который ведёт осек патур»</p></div>
-<div class="sc"><i>Дом</i><p>«Электрик в Петах-Тикве, который не пропадёт после первого звонка»</p></div>
-<div class="sc"><i>Переезд</i><p>«Переезжаем в Беэр-Шеву. Кто расскажет про районы и школы?»</p></div>
-<div class="sc"><i>Работа</i><p>«Ищу работу продакт-менеджером в финтехе. Кто познакомит с командой в Тель-Авиве?»</p></div>
-<div class="sc"><i>Кружки и школы</i><p>«Ищем кружок робототехники для 10-летнего в Ришоне. Куда ходят ваши?»</p></div>
-<div class="sc"><i>Иврит</i><p>«Кто готов час поговорить на иврите за кофе? Взамен помогу с английским»</p></div>
-<div class="sc"><i>Своё дело</i><p>«Открываю кофейню. Кто знает, как получить лицензию в Тель-Авиве?»</p></div>
-<div class="sc"><i>Жильё</i><p>«Ищем квартиру в Хайфе без маклера. Кто знает хозяина?»</p></div>
+<div class="scen"><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.7-7 10-7 10z"/></svg></span><i>Здоровье</i><p>«Ищу логопеда в Хайфе, который работает с детьми-билингвами»</p></div><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 13h5M10 17h5"/></svg></span><i>Документы и деньги</i><p>«Нужен бухгалтер, который ведёт осек патур»</p></div><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg></span><i>Дом</i><p>«Электрик в Петах-Тикве, который не пропадёт после первого звонка»</p></div><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2"/></svg></span><i>Работа</i><p>«Ищу работу продакт-менеджером в финтехе. Кто познакомит с командой в Тель-Авиве?»</p></div></div>
+<details class="more"><summary><span class="pl">+</span> Ещё 5 примеров</summary>
+<div class="scen"><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.5"/><circle cx="17" cy="18" r="1.5"/></svg></span><i>Переезд</i><p>«Переезжаем в Беэр-Шеву. Кто расскажет про районы и школы?»</p></div><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span><i>Кружки и школы</i><p>«Ищем кружок робототехники для 10-летнего в Ришоне. Куда ходят ваши?»</p></div><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M8 4v2M6 6c0 4 3 7 6 8"/><path d="M12 20l4-9 4 9M13.5 17h5"/></svg></span><i>Иврит</i><p>«Кто готов час поговорить на иврите за кофе? Взамен помогу с английским»</p></div><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1-5h14l1 5"/><path d="M5 9v11h14V9"/><path d="M4 9h16"/></svg></span><i>Своё дело</i><p>«Открываю кофейню. Кто знает, как получить лицензию в Тель-Авиве?»</p></div><div class="sc"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l2 2"/></svg></span><i>Жильё</i><p>«Ищем квартиру в Хайфе без маклера. Кто знает хозяина?»</p></div></div>
+</details>
 </div>
-<h3 style="margin-top:36px">Как идёт один запрос</h3>
-<div class="steps">
-<div class="step"><b>1</b>Ты пишешь: «#запрос Ищу репетитора по ивриту к экзамену в ульпане. Хочу того, у кого кто-то из вас занимался».</div>
-<div class="step"><b>2</b>Кто-то отвечает: «Я полгода занималась у своей учительницы. Спрошу, есть ли у неё место».</div>
-<div class="step"><b>3</b>Учительница согласна, и вас знакомят в личке.</div>
-<div class="step"><b>4</b>Ты пишешь: «Нашлось, спасибо!» Так другие видят, что здесь помогают.</div>
+</section>
+
+<section class="band" id="who" style="background:var(--seaBg)">
+<div class="wrap">
+<h2>Кто мы</h2>
+<p>Мы команда Науры: Илья, Руслан и Аня. Заявки принимает Аня. Делаем два продукта, а Naura Israel связывает их вживую. В чате знакомят свои: незнакомых напрямую не сводим.</p>
+<div class="flow">
+<div class="fl"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c0-3 2.5-5 5-5M21 20c0-3-2.5-5-5-5"/><path d="M10 17h4"/></svg></div><b>Naura Meets</b><span>знакомит с новыми людьми</span><em>Как попасть на встречи, спроси Аню</em></div>
+<div class="ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<div class="fl mid"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div><b>Чат Naura Israel</b><span>своих находят через знакомых</span></div>
+<div class="ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<div class="fl"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7l8 .5M7 8l4 8M17 9l-4 7"/></svg></div><b>Naura Graph</b><span>твои люди собраны вместе, видно, кто поможет</span><em>Пока в закрытом доступе</em></div>
 </div>
-<div class="startbox" style="margin-top:32px">
-<h3>Как это складывается</h3>
-<p style="margin:8px 0 0">Маша переехала в Хайфу. На встрече через Naura Meets познакомилась с Олей, и та позвала её в Naura Israel. В чате Маша нашла репетитора по ивриту и сохранила его в Naura Graph. Через месяц коллега спросила, кто учит ивриту, и Маша нашла контакт за минуту. А потом сама познакомила Олю со своим бухгалтером.</p>
+<p class="story">Например, Маша познакомилась с Олей через Meets, и та позвала её в чат. В чате Маша нашла репетитора и сохранила его в Graph. Через месяц нашла его контакт за минуту для коллеги.</p>
+<div class="mv">
+<div><i>Миссия</i><p>Помогаем каждому находить нужных людей через тех, кому он доверяет.</p></div>
+<div><i>Видение</i><p>Мир, в котором человеку можно доверять, потому что за него ручаются свои.</p></div>
 </div>
-<p class="note">Все примеры на странице придуманы для понятности, это не реальные случаи.</p>
+<p style="margin-top:16px"><b>Как мы работаем с участниками.</b> С каждым говорим как с самым важным клиентом. Знакомимся, помогаем войти и найти первых своих.</p>
 </div>
 </section>
 
@@ -176,18 +249,18 @@ details.val .body{padding:0 24px 22px}
 <div class="wrap two">
 <div>
 <h2>Как попасть</h2>
-<p>Чат закрытый, вход по заявке. Напиши Ане: <a href="https://t.me/shefel">@shefel</a>.</p>
+<p>Чат закрытый, вход по заявке. Напиши Ане: <a href="https://t.me/shefel?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20%D1%81%20%D0%BC%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82%D0%B0%20Naura%20Israel">@shefel</a>.</p>
 <p>Мы рады тем, кто:</p>
 <ul class="check"><li>живёт в Израиле;</li><li>у кого есть свой круг, и кто готов знакомить своих;</li><li>отвечает на чужие запросы, а не только просит;</li><li>пришёл за знакомствами, а не продавать.</li></ul>
 </div>
 <div>
-<h3>Как мы решаем по заявке</h3>
-<ul class="nolist">
+<p style="font-weight:600">Пустой профиль не повод для отказа. Если мы не знакомы, просто напишем и спросим пару вещей.</p>
+<details class="fold"><summary>Как мы решаем по заявке <span class="pl">+</span></summary>
+<div class="in"><ul>
 <li><b>Сразу пускаем,</b> если тебя позвал кто-то из чата или команды, или тебя лично знает кто-то из команды. В заявке скажи, кто тебя позвал или где ты о нас узнал.</li>
 <li><b>Если мы не знакомы,</b> напишем в личку и спросим: чем занимаешься, кого ищешь в Израиле и откуда знаешь про чат. Ответил понятно, и это не реклама? Пускаем.</li>
-<li><b>Пустой профиль не повод для отказа.</b> Просто спросим.</li>
 <li><b>Не пускаем</b> тех, кто пришёл продавать, и новые аккаунты, которые не отвечают на вопросы. Если отказали, мы скажем об этом, а не будем молчать. Подать заявку снова можно.</li>
-</ul>
+</ul></div></details>
 </div>
 </div>
 </section>
@@ -206,13 +279,12 @@ details.val .body{padding:0 24px 22px}
 <div>
 <h2>Как участвовать дальше</h2>
 <p>Сколько давать, решаешь сам. Чем больше делаешь, тем быстрее находишь своих.</p>
-<ol class="rules">
-<li><b>Помогай в чате.</b> Проси, отвечай на чужие запросы, знакомь своих с их согласия, встречай новичков. Этого уже достаточно.</li>
-<li><b>Круто: собери своих в Naura Graph.</b> Кого нашёл в чате, сохранишь у себя. Видно, кто из знакомых может помочь.</li>
-<li><b>Ещё круче: знакомься через Naura Meets.</b> Так выходят в новую сферу, где пока мало знакомых. Как попасть на встречи, спроси Аню.</li>
-<li>Знаешь, кому чат поможет? Пусть напишет Ане.</li>
-</ol>
-<p style="margin-top:12px">Naura Graph пока в закрытом доступе. Хочешь попробовать? Напиши Ане.</p>
+<div class="ladder">
+<div class="step2"><span class="n">1</span><div><b>Помогай в чате</b><span>Проси, отвечай, знакомь своих с их согласия, встречай новичков. Этого уже достаточно.</span></div></div>
+<div class="step2 s2"><span class="n">2</span><div><b>Круто: собери своих в Naura Graph</b><span>Кого нашёл в чате, сохранишь у себя. Видно, кто из знакомых может помочь.</span></div></div>
+<div class="step2 s3"><span class="n">3</span><div><b>Ещё круче: знакомься через Naura Meets</b><span>Так выходят в новую сферу, где пока мало знакомых. Как попасть на встречи, спроси Аню.</span></div></div>
+</div>
+<p class="note">Знаешь, кому чат поможет? Пусть напишет Ане. Naura Graph пока в закрытом доступе. Хочешь попробовать? Напиши Ане.</p>
 </div>
 </div>
 </section>
@@ -225,56 +297,40 @@ details.val .body{padding:0 24px 22px}
 </div>
 </section>
 
-<section class="band rulesband" id="rules">
+<section class="band" id="rules" style="background:var(--seaBg)">
 <div class="wrap">
 <h2>Правила и три «С»</h2>
 <p class="lead">Ценности о том, как у нас принято. Правила о том, чего нельзя. Если правило нарушено, действуют три «С».</p>
-<div class="ccards">
-<div class="cc cc1"><span class="n">1</span><b>Случайность</b>Первый раз. Напишем в личку и объясним.</div>
-<div class="cc cc2"><span class="n">2</span><b>Совпадение</b>Второй раз. Предупредим и на время ограничим возможность писать.</div>
-<div class="cc cc3"><span class="n">3</span><b>Система</b>Третий раз. Попрощаемся и удалим из чата.</div>
+<div class="sss">
+<div class="s3 a"><span class="n">1</span><b>Случайность</b><span>Первый раз. Напишем в личку и объясним.</span></div>
+<div class="s3 b"><span class="n">2</span><b>Совпадение</b><span>Второй раз. Предупредим и на время ограничим возможность писать.</span></div>
+<div class="s3 c"><span class="n">3</span><b>Система</b><span>Третий раз. Попрощаемся и удалим из чата.</span></div>
 </div>
-<h3>Чего нельзя</h3>
-<div class="nos">
-<div class="no2"><h3>Оскорблять и травить</h3><q>Ты вообще ничего в этом не понимаешь</q><div class="act">Напишем в личку, дальше по трём «С». Тому, кого задели, тоже напишем.</div></div>
-<div class="no2"><h3>Рассылать рекламу и спам</h3><q>Пишите в личку, расскажу про свой курс</q><div class="act">Рекламу удалим и напишем в личку. Спам удаляем сразу.</div></div>
-<div class="no2"><h3>Собирать контакты для рассылок</h3><q>Скиньте номера, добавлю вас в свой канал</q><div class="act">По трём «С».</div></div>
-<div class="no2"><h3>Заводить фейки и чаты-двойники</h3><q class="d">Аккаунт под чужим именем или чат «Naura Israel 2» для своей рекламы</q><div class="act">По трём «С». Ботов считаем спамом.</div></div>
-<div class="no2"><h3>Обманывать</h3><q class="d">Выдать себя за врача или юриста, не будучи им</q><div class="act">По трём «С». Если обманывают ради денег, это мошенничество: удаляем сразу.</div></div>
+<div class="folds">
+<details class="fold"><summary>Чего нельзя и что за это будет <span class="pl">+</span></summary><div class="in">
+<div class="no2"><b>Оскорблять и травить</b><q>Ты вообще ничего в этом не понимаешь</q><div class="act">Напишем в личку, дальше по трём «С». Тому, кого задели, тоже напишем.</div></div>
+<div class="no2"><b>Рассылать рекламу и спам</b><q>Пишите в личку, расскажу про свой курс</q><div class="act">Рекламу удалим и напишем в личку. Спам удаляем сразу.</div></div>
+<div class="no2"><b>Собирать контакты для рассылок</b><q>Скиньте номера, добавлю вас в свой канал</q><div class="act">По трём «С».</div></div>
+<div class="no2"><b>Заводить фейки и чаты-двойники</b><q class="d">Аккаунт под чужим именем или чат «Naura Israel 2» для своей рекламы</q><div class="act">По трём «С». Ботов считаем спамом.</div></div>
+<div class="no2"><b>Обманывать</b><q class="d">Выдать себя за врача или юриста, не будучи им</q><div class="act">По трём «С». Если обманывают ради денег, это мошенничество: удаляем сразу.</div></div>
+<p style="margin:10px 0 0">Дал чужой контакт без спроса? Это против «Согласия». Удалим сообщение, поблагодарим за желание помочь и объясним, почему так нельзя.</p>
+</div></details>
+<details class="fold"><summary>Что мы не модерируем <span class="pl">+</span></summary><div class="in"><ul><li>спор по делу;</li><li>критику Науры, на неё отвечаем;</li><li>вопрос не по теме.</li></ul><p style="margin:8px 0 0;color:var(--soft)">Если спор мешает остальным, предложим продолжить в личке.</p></div></details>
+<details class="fold"><summary>Как мы решаем <span class="pl">+</span></summary><div class="in"><ul><li>Решения принимает команда.</li><li>Удаляем только того, кого уже предупредили. Исключение: спам и мошенничество.</li><li>Вернуться после удаления можно: напиши тому, кто удалил.</li><li>Если ты в Науре, удаление из чата её не трогает.</li></ul></div></details>
 </div>
-<p style="margin-top:18px">Дал чужой контакт без спроса? Это против «Согласия». Удалим сообщение, поблагодарим за желание помочь и объясним, почему так нельзя.</p>
-<div class="side">
-<div>
-<h3>Что мы не модерируем</h3>
-<ul><li>спор по делу;</li><li>критику Науры, на неё отвечаем;</li><li>вопрос не по теме.</li></ul>
-<p style="color:var(--soft);margin-top:10px">Если спор мешает остальным, предложим продолжить в личке.</p>
-</div>
-<div>
-<h3>Как мы решаем</h3>
-<ul><li>Решения принимает команда.</li><li>Удаляем только того, кого уже предупредили. Исключение: спам и мошенничество.</li><li>Вернуться после удаления можно: напиши тому, кто удалил.</li><li>Если ты в Науре, удаление из чата её не трогает.</li></ul>
-</div>
-</div>
-<p style="margin-top:22px">Видишь нарушение? Напиши команде в чате или лично.</p>
+<p style="margin-top:18px">Видишь нарушение? Напиши команде в чате или лично.</p>
 </div>
 </section>
 
-<section class="band" id="why" style="background:var(--seaBg)">
+<footer class="band foot">
 <div class="wrap">
-<h2>Почему через знакомых</h2>
-<div class="why">
-<div><b class="big">3,74</b><p>посредника в среднем между двумя людьми в Facebook (данные 2011 года, около 721 млн пользователей). Но сам путь часто не видно. Нужен тот, кто подскажет. Для этого и чат.</p></div>
-<div><b class="big">20 млн+</b><p>человек проверил LinkedIn: новую работу чаще помогали найти не близкие друзья, а знакомые, с которыми у тебя несколько общих знакомых. Особенно в цифровых отраслях.</p></div>
-<div><b class="big">Просить не стыдно</b><p>Спрашивай прямо.</p></div>
-</div>
-</div>
-</section>
-
-<footer class="band foot" style="background:var(--bg);color:var(--ink)">
-<div class="wrap">
-<h2 style="color:var(--ink)">Нужный человек часто ближе, чем кажется.</h2>
+<h2>Нужный человек часто ближе, чем кажется.</h2>
 <p style="color:var(--soft)">Здесь помогаем до него дотянуться. Уйти из чата можно когда угодно, без объяснений.</p>
+<a class="btn" href="https://t.me/shefel?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20%D1%81%20%D0%BC%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82%D0%B0%20Naura%20Israel">Написать Ане в Telegram <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </div>
 </footer>
+
+<a class="btn sticky" href="https://t.me/shefel?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20%D1%81%20%D0%BC%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82%D0%B0%20Naura%20Israel">Написать Ане в Telegram <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 
 <script>
 {
@@ -295,5 +351,6 @@ const V=[
 document.getElementById('vals').innerHTML=V.map(v=>`<details class="val"><summary><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[v[0]]}</svg></div><div><h3>${v[1]}</h3><p>${v[2]}</p></div><span class="pl" aria-hidden="true">+</span></summary><div class="body"><div class="ex ok"><span>Так</span>${v[3]}</div><div class="ex no"><span>Не так</span>${v[4]}</div></div></details>`).join('');
 }
 </script>
+<script>{const b=document.querySelector(".sticky");const f=()=>b.classList.toggle("on",scrollY>600);addEventListener("scroll",f,{passive:true});f();}</script>
 </body>
 </html>
