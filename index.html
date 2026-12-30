@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Манифест Naura Israel</title>
-<meta name="claude:search" content="Манифест закрытого чата сообщества в Telegram: цель, миссия и видение, как попасть и как тебя встретят, с чего начать, как выглядит запрос, почему через знакомых, карта ценностей с примерами «так» и «не так», как попасть, правила общения и безопасности, принцип трёх «С». Светлая страница с иллюстрацией сети знакомств: ты, знакомый и нужный человек. Похоже на страницу «о сообществе» или кодекс участника.">
+<meta name="claude:search" content="Манифест закрытого чата сообщества в Telegram: кто мы и зачем, миссия и видение, с чем приходят — сценарии запросов, почему через знакомых, как попасть и как мы идём вместе, ценности с раскрывающимися примерами, как участвовать, правила и принцип трёх «С» с примерами нарушений. Светлая страница с иллюстрацией сети знакомств.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -55,6 +55,37 @@ ol.rules{padding-left:22px;margin:0}ol.rules li{margin-bottom:10px}
 .foot p{color:#c4c3bd;margin-top:10px}
 .tags code{background:var(--tint);padding:2px 8px;border-radius:6px;font-family:inherit;color:var(--sea);font-weight:500}
 @media(max-width:760px){.three-col{grid-template-columns:minmax(0,1fr)}.why{grid-template-columns:minmax(0,1fr)}.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:minmax(0,1fr)}}
+.scen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:8px}
+.sc{background:var(--paper);border-radius:24px;padding:18px 20px}
+.sc i{font-style:normal;font-size:13px;font-weight:700;color:var(--sea);display:block;margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em}
+.sc p{margin:0;font-size:16px}
+.sc.give{background:var(--tint)}
+details.val{padding:0}
+details.val summary{list-style:none;cursor:pointer;padding:22px 24px;display:grid;grid-template-columns:44px minmax(0,1fr) 24px;gap:14px;align-items:center}
+details.val summary::-webkit-details-marker{display:none}
+details.val summary .ic{margin:0}
+details.val summary h3{margin:0}
+details.val summary p{margin:2px 0 0;font-size:15px;color:var(--soft)}
+details.val summary .pl{font-size:24px;color:var(--sea);font-weight:700;transition:transform .2s}
+details.val[open] summary .pl{transform:rotate(45deg)}
+details.val .body{padding:0 24px 22px}
+.vals2{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.rulesband{background:#0b0b0b;color:#fdfdfc}
+.rulesband h2,.rulesband h3{color:#fdfdfc}
+.rulesband .lead{color:#c4c3bd}
+.ccards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:10px 0 28px}
+.cc{border-radius:28px;padding:24px;color:#fff;min-height:170px;display:flex;flex-direction:column;gap:8px}
+.cc .n{font-size:44px;font-weight:800;line-height:1;opacity:.9}
+.cc b{font-size:24px}
+.cc1{background:#8642ff}.cc2{background:#ad6248}.cc3{background:#fdfdfc;color:#0b0b0b}
+.nos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.no2{background:#1c1c1a;border-radius:22px;padding:18px 20px}
+.no2 h3{font-size:18px;margin:0 0 6px}
+.no2 q{display:block;color:#c4c3bd;font-size:15px;margin-bottom:8px;quotes:"«" "»"}
+.no2 q.d{quotes:none}.no2 .act{font-size:15px;color:#d9c7ff}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.side ul{padding-left:20px;margin:0}.side li{margin-bottom:6px;color:#e8e6e1}
+@media(max-width:760px){.ccards,.side{grid-template-columns:minmax(0,1fr)}.cc{min-height:0}.scen{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sc{padding:14px;border-radius:20px}.sc p{font-size:14px}.sc i{font-size:11px}}
 </style>
 </head>
 <body>
@@ -64,8 +95,8 @@ ol.rules{padding-left:22px;margin:0}ol.rules li{margin-bottom:10px}
 <div>
 <img class="logo" src="logo.svg" alt="Naura">
 <h1>Naura Israel</h1>
-<p class="lead">Мы собираемся, чтобы у каждого в Израиле быстрее появлялись свои — через тех, кому доверяем.</p>
-<nav aria-label="Разделы"><a href="#who">Как попасть</a><a href="#how">Как это выглядит</a><a href="#values">Ценности</a><a href="#part">Как участвовать</a><a href="#rules">Правила</a><a href="#naura">Миссия</a></nav>
+<p class="lead">В новом месте своих мало. Мы собираемся, чтобы у каждого в Израиле быстрее появлялись свои. Через тех, кому доверяем.</p>
+<nav aria-label="Разделы"><a href="#about">Кто мы</a><a href="#cases">С чем приходят</a><a href="#join">Как попасть</a><a href="#values">Ценности</a><a href="#rules">Правила</a></nav>
 </div>
 <svg viewBox="0 0 520 380" role="img" aria-label="Схема: ты, твой знакомый и нужный человек, связанные линиями среди других людей">
 <g stroke="var(--line)" stroke-width="2">
@@ -85,51 +116,83 @@ ol.rules{padding-left:22px;margin:0}ol.rules li{margin-bottom:10px}
 </div>
 </header>
 
-<section class="band" id="who">
+<section class="band" id="about">
 <div class="wrap two">
 <div>
-<h2>Привет! Это Naura Israel</h2>
-<p>Свои — это люди, к которым можно прийти с вопросом и которым можно доверять. В новом месте их особенно не хватает. Врач, которого советует друг. Бухгалтер, с которым работал коллега. Человек, который уже прошёл то, что тебе только предстоит.</p>
-<p>Здесь их находят через знакомых — и сами становятся такими своими для других.</p>
-<h3 style="margin-top:22px" id="join">Как попасть</h3>
-<p>Чат закрытый, вход по заявке. Чтобы вступить, напиши Ане: <a href="https://t.me/shefel">@shefel</a>. Мы рады тем, кто:</p>
+<h2>Кто мы и зачем</h2>
+<p>Своими мы называем тех, к кому можно прийти с вопросом и кому можно доверять. Врач, которого советует друг. Бухгалтер, с которым работал коллега. Няня, которую хвалят соседи. Человек, который уже прошёл то, что тебе только предстоит.</p>
+<p>Здесь их находят через знакомых. И сами становятся своими для других.</p>
+</div>
+<div>
+<p><b>Мы команда Науры:</b> Илья, Руслан и Аня. Аня ведёт сообщество. Делаем приложение, где твои люди собраны вместе, а нужного человека можно найти через знакомых. Пока оно открыто не всем. Чат устроен так же: незнакомых напрямую не сводим.</p>
+<p><b>Наша миссия:</b> помогаем каждому находить нужных людей через тех, кому он доверяет.</p>
+<p><b>Наше видение:</b> мир, в котором человеку можно доверять, потому что за него ручаются свои.</p>
+<p>В Naura Israel мы делаем это на практике.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="cases" style="background:var(--seaBg)">
+<div class="wrap">
+<h2>С чем сюда приходят</h2>
+<p class="lead">Запрос начинается с тега #запрос. Чем конкретнее, тем быстрее найдётся человек.</p>
+<div class="scen">
+<div class="sc"><i>Здоровье</i><p>«Ищу русскоговорящего педиатра в Хайфе, принимает по „Маккаби“»</p></div>
+<div class="sc"><i>Документы и деньги</i><p>«Нужен бухгалтер, который ведёт осек патур»</p></div>
+<div class="sc"><i>Дом</i><p>«Электрик в Петах-Тикве, который не пропадёт после первого звонка»</p></div>
+<div class="sc"><i>Переезд</i><p>«Переезжаем в Беэр-Шеву. Кто расскажет про районы и школы?»</p></div>
+<div class="sc"><i>Работа</i><p>«Ищу работу продакт-менеджером в финтехе. Кто познакомит с командой в Тель-Авиве?»</p></div>
+<div class="sc"><i>Дети</i><p>«Ищем кружок робототехники для 10-летнего в Ришоне. Куда ходят ваши?»</p></div>
+<div class="sc"><i>Иврит</i><p>«Кто готов час поговорить на иврите за кофе? Взамен помогу с английским»</p></div>
+<div class="sc"><i>Своё дело</i><p>«Открываю кофейню. Кто знает, как получить лицензию в Тель-Авиве?»</p></div>
+<div class="sc"><i>Жильё</i><p>«Ищем квартиру в Хайфе без маклера. Кто знает хозяина?»</p></div>
+</div>
+<h3 style="margin-top:36px">Как идёт один запрос</h3>
+<div class="steps">
+<div class="step"><b>1</b>Ты пишешь: «#запрос Ищу русскоговорящего педиатра в Хайфе, принимает по „Маккаби“».</div>
+<div class="step"><b>2</b>Кто-то отвечает: «Наш врач как раз такой. Спрошу, можно ли дать тебе контакт».</div>
+<div class="step"><b>3</b>Врач согласен, и вас знакомят в личке.</div>
+<div class="step"><b>4</b>Ты пишешь: «Нашлось, спасибо!» Так другие видят, что здесь помогают.</div>
+</div>
+<p class="note">Все примеры на странице придуманы для понятности, это не реальные случаи.</p>
+</div>
+</section>
+
+<section class="band" id="why">
+<div class="wrap">
+<h2>Почему через знакомых</h2>
+<div class="why">
+<div><b class="big">3,74</b><p>посредника в среднем между двумя людьми в Facebook (данные 2011 года, около 721 млн пользователей). Но сам путь часто не видно. Нужен тот, кто подскажет. Для этого и чат.</p></div>
+<div><b class="big">20 млн+</b><p>человек проверил LinkedIn: новую работу чаще помогали найти не близкие друзья, а знакомые, с которыми у тебя несколько общих знакомых. Особенно в цифровых отраслях.</p></div>
+<div><b class="big">Просить не стыдно</b><p>Спрашивай прямо.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="join" style="background:var(--seaBg)">
+<div class="wrap two">
+<div>
+<h2>Как попасть</h2>
+<p>Чат закрытый, вход по заявке. Напиши Ане: <a href="https://t.me/shefel">@shefel</a>.</p>
+<p>Мы рады тем, кто:</p>
 <ul class="check"><li>живёт в Израиле;</li><li>готов знакомить своих и помогать с запросами;</li><li>пришёл за знакомствами, а не за рекламой.</li></ul>
 </div>
 <div>
 <div class="startbox">
 <h2>Как мы идём вместе</h2>
-<p>Пока не случилось твоё первое знакомство через чат — нашёл нужного человека, узнал кого-то из другой сферы или познакомил своих, — мы помогаем активно. Потом действуешь сам, а мы рядом.</p>
+<p>Пока у тебя не случилось первое знакомство через чат, мы помогаем активно. Потом справляешься сам, а мы рядом.</p>
 <h3 style="margin-top:16px">Пока ищешь первое знакомство</h3>
 <ol class="rules">
 <li><b>Знакомимся.</b> Ответим на заявку и спросим, кого тебе сейчас не хватает.</li>
-<li><b>Выбираешь, зачем тебе чат:</b> найти конкретного человека, узнать людей из других сфер или помогать своим.</li>
-<li><b>Пишешь в чат.</b> Расскажи о себе в двух-трёх фразах: чем занимаешься, кого ищешь, с кем можешь познакомить. Подскажем, как спросить точнее. Не ответили — напиши нам, разберёмся вместе.</li>
+<li><b>Выбираешь, зачем тебе чат.</b> Найти конкретного человека, узнать людей из других сфер или помогать своим.</li>
+<li><b>Пишешь в чат.</b> Пара фраз о себе: чем занимаешься, кого ищешь, с кем можешь познакомить. Подскажем, как спросить точнее. Не ответили? Напиши нам.</li>
 </ol>
 <h3 style="margin-top:16px">Дальше</h3>
 <ol class="rules" start="4">
-<li>Просишь, отвечаешь, знакомишь — сколько хочешь.</li>
-<li>Знаешь, кому чат поможет, — пусть напишет Ане.</li>
+<li>Просишь, отвечаешь, знакомишь. Сколько хочешь.</li>
+<li>Знаешь, кому чат поможет? Пусть напишет Ане.</li>
 </ol>
 </div>
-</div>
-</div>
-</section>
-
-<section class="band" id="how" style="background:var(--seaBg)">
-<div class="wrap">
-<h2>Как это выглядит</h2>
-<div class="steps">
-<div class="step"><b>1</b>Ты пишешь: «#запрос Ищу русскоговорящего педиатра в Хайфе, который принимает по „Маккаби“».</div>
-<div class="step"><b>2</b>Кто-то отвечает: «Наш врач как раз такой. Спрошу, можно ли дать тебе контакт».</div>
-<div class="step"><b>3</b>Врач согласен — тебя знакомят в личке.</div>
-<div class="step"><b>4</b>Ты пишешь в чат: «Нашлось, спасибо!» — и все видят, что это работает.</div>
-</div>
-<p class="note">Для примера.</p>
-<h2 style="margin-top:40px">Почему через знакомых</h2>
-<div class="why">
-<div><b class="big">3,74</b><p>посредника в среднем между двумя людьми в Facebook (данные 2011 года, около 721 млн пользователей). Но сам путь часто не находится — нужен тот, кто подскажет. Для этого и чат.</p></div>
-<div><b class="big">20 млн+</b><p>человек в эксперименте LinkedIn: новую работу чаще помогали найти не близкие друзья, а знакомые, с которыми у тебя несколько общих знакомых — особенно в цифровых профессиях.</p></div>
-<div><b class="big">Просить не стыдно</b><p>Спрашивай прямо — для этого чат и собран.</p></div>
 </div>
 </div>
 </section>
@@ -137,75 +200,61 @@ ol.rules{padding-left:22px;margin:0}ol.rules li{margin-bottom:10px}
 <section class="band" id="values">
 <div class="wrap">
 <h2>Наши ценности</h2>
-<p class="lead">Как у нас принято — и как это выглядит в жизни.</p>
-<div class="vals" id="vals"></div>
-<p class="note">Примеры — для понятности, это не реальные случаи.</p>
+<p class="lead">Пять вещей, на которых держится чат. Нажми, чтобы увидеть пример.</p>
+<div class="vals2" id="vals"></div>
 </div>
 </section>
 
 <section class="band" id="part" style="background:var(--seaBg)">
 <div class="wrap">
 <h2>Как участвовать</h2>
-<p>Сколько давать — решаешь сам.</p>
+<p>Сколько давать, решаешь сам:</p>
 <div class="steps three-col">
 <div class="step"><b>1</b><strong>Приходи с запросом,</strong> когда нужно.</div>
 <div class="step"><b>2</b><strong>Знакомь своих</strong> и отвечай на чужие запросы.</div>
 <div class="step"><b>3</b><strong>Помогай делать чат лучше:</strong> встречай новичков, предлагай идеи.</div>
 </div>
-<p style="margin-top:16px">Каждое знакомство здесь — ещё одна связь доверия. Чем их больше, тем быстрее найдётся следующий нужный человек.</p>
+<p style="margin-top:16px">Чем чаще знакомим своих, тем быстрее находится следующий нужный человек.</p>
 </div>
 </section>
 
-<section class="band" id="rules">
+<section class="band rulesband" id="rules">
 <div class="wrap">
-<h2>Правила</h2>
-<p class="lead">Ценности — о том, как у нас принято. А это нельзя — за это действуют три «С».</p>
-<div class="two">
+<h2>Правила и три «С»</h2>
+<p class="lead">Ценности о том, как у нас принято. Правила о том, чего нельзя. Если правило нарушено, действуют три «С».</p>
+<div class="ccards">
+<div class="cc cc1"><span class="n">1</span><b>Случайность</b>Первый раз. Напишем в личку и объясним.</div>
+<div class="cc cc2"><span class="n">2</span><b>Совпадение</b>Второй раз. Предупредим и на время ограничим возможность писать.</div>
+<div class="cc cc3"><span class="n">3</span><b>Система</b>Третий раз. Попрощаемся и удалим из чата.</div>
+</div>
+<h3>Чего нельзя</h3>
+<div class="nos">
+<div class="no2"><h3>Оскорблять и травить</h3><q>Ты вообще ничего в этом не понимаешь</q><div class="act">Напишем в личку, дальше по трём «С». Тому, кого задели, тоже напишем.</div></div>
+<div class="no2"><h3>Рассылать рекламу и спам</h3><q>Пишите в личку, расскажу про свой курс</q><div class="act">Рекламу удалим и напишем в личку. Спам удаляем сразу.</div></div>
+<div class="no2"><h3>Собирать контакты для рассылок</h3><q>Скиньте номера, добавлю вас в свой канал</q><div class="act">По трём «С».</div></div>
+<div class="no2"><h3>Заводить фейки и чаты-двойники</h3><q class="d">Аккаунт под чужим именем или чат «Naura Israel 2» для своей рекламы</q><div class="act">По трём «С». Ботов считаем спамом.</div></div>
+<div class="no2"><h3>Обманывать</h3><q class="d">Выдать себя за врача или юриста, не будучи им</q><div class="act">По трём «С». Если обманывают ради денег, это мошенничество: удаляем сразу.</div></div>
+</div>
+<p style="margin-top:18px">Дал чужой контакт без спроса? Это против «Согласия». Удалим сообщение, поблагодарим за желание помочь и объясним, почему так нельзя.</p>
+<div class="side">
 <div>
-<h3>Нельзя</h3>
-<ul class="nolist">
-<li>оскорблять и травить;</li>
-<li>рассылать рекламу и спам;</li>
-<li>собирать контакты участников для рассылок;</li>
-<li>заводить фейковые аккаунты и чаты-двойники;</li>
-<li>обманывать.</li>
-</ul>
-<p>Решения принимает команда: может предупредить, ограничить и удалить из чата.</p>
+<h3>Что мы не модерируем</h3>
+<ul><li>спор по делу;</li><li>критику Науры, на неё отвечаем;</li><li>вопрос не по теме.</li></ul>
+<p style="color:#c4c3bd;margin-top:10px">Если спор мешает остальным, предложим продолжить в личке.</p>
 </div>
 <div>
-<h3>Если правила нарушены — три «С»</h3>
-<div class="three v">
-<div class="c c1"><b>Случайность</b>Первый раз: напишем в личку и объясним.</div>
-<div class="c c2"><b>Совпадение</b>Второй раз: предупредим и на время ограничим возможность писать.</div>
-<div class="c c3"><b>Система</b>Третий раз: попрощаемся и удалим из чата.</div>
-</div>
-<p>Спам и мошенничество удаляем сразу.</p>
+<h3>Как мы решаем</h3>
+<ul><li>Решения принимает команда.</li><li>Удаляем только того, кого уже предупредили. Исключение: спам и мошенничество.</li><li>Вернуться после удаления можно: напиши тому, кто удалил.</li><li>Если ты в Науре, удаление из чата её не трогает.</li></ul>
 </div>
 </div>
-<p style="margin-top:20px">Вопрос, идея или видишь нарушение — напиши команде в чате или лично.</p>
+<p style="margin-top:22px">Видишь нарушение? Напиши команде в чате или лично.</p>
 </div>
 </section>
 
-<section class="band" id="naura" style="background:var(--seaBg)">
-<div class="wrap two">
-<div>
-<h2>Зачем это Науре</h2>
-<p><b>Наша миссия:</b> помогаем каждому находить нужных людей через тех, кому он доверяет.</p>
-<p><b>Наше видение:</b> мир, в котором человеку можно доверять, потому что за него ручаются свои.</p>
-<p>Naura Israel — эта миссия в одном месте: здесь своих находят через тех, кому доверяют.</p>
-</div>
-<div>
-<h2>Кто мы</h2>
-<p>Команда Науры: Илья, Руслан и Аня — комьюнити-менеджер. Мы делаем приложение, где твои люди собраны в одном месте, а нужного можно найти через знакомых. Пока оно открыто не всем. Чат устроен на том же подходе: незнакомых напрямую не сводим.</p>
-<p>Уйти из чата можно в любой момент, без объяснений.</p>
-</div>
-</div>
-</section>
-
-<footer class="band foot">
+<footer class="band foot" style="background:var(--seaBg);color:var(--ink)">
 <div class="wrap">
-<h2>Нужный человек часто ближе, чем кажется.</h2>
-<p>Здесь помогаем до него дотянуться. Naura Israel.</p>
+<h2 style="color:var(--ink)">Нужный человек часто ближе, чем кажется.</h2>
+<p style="color:var(--soft)">Здесь помогаем до него дотянуться. Уйти из чата можно когда угодно, без объяснений.</p>
 </div>
 </footer>
 
@@ -220,12 +269,12 @@ respect:'<path d="M4 5h16v10H9l-5 4z"/>'
 };
 const V=[
 ['trust','Доверие','Советуем только тех, за кого готовы поручиться.','«Знаю хорошего электрика, он делал ремонт у нас дома. Могу познакомить».','«Где-то видел объявление, вроде нормальный».'],
-['consent','Согласие','Человек сам решает, кому давать свой контакт.','«Знаю бухгалтера. Спрошу, можно ли дать тебе его контакт, — и напишу в личку».','«Вот номер моего бухгалтера: 05…» — без спроса.'],
+['consent','Согласие','Человек сам решает, кому давать свой контакт.','«Знаю бухгалтера. Спрошу, можно ли дать тебе его контакт, и напишу в личку».','«Вот номер моего бухгалтера: 05…» без спроса.'],
 ['target','Конкретный запрос','Чем точнее просишь, тем быстрее найдётся свой человек.','«Ищу русскоговорящего педиатра в Хайфе, который принимает по „Маккаби“».','«Посоветуйте врача».'],
-['give','Сначала дать','Знакомишь своих, даже когда тебе самому пока ничего не нужно.','«Видел вопрос про ипотеку. Мой сосед — ипотечный брокер, спрошу, готов ли он поговорить».','Видеть чужой запрос, знать, кто поможет, и промолчать.'],
+['give','Сначала дать','Знакомишь своих, даже когда тебе самому пока ничего не нужно.','«Видел вопрос про ипотеку. Мой сосед ипотечный брокер, спрошу, готов ли он поговорить».','Видеть чужой запрос, знать, кто поможет, и промолчать.'],
 ['respect','Уважение','Спорим о деле, а не о человеке.','«Мне этот врач не подошёл: долго ждать записи. Но кому-то может быть удобно».','Переходить на личности.']
 ];
-document.getElementById('vals').innerHTML=V.map(v=>`<article class="val"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[v[0]]}</svg></div><h3>${v[1]}</h3><p>${v[2]}</p><div class="ex ok"><span>Так</span>${v[3]}</div><div class="ex no"><span>Не так</span>${v[4]}</div></article>`).join('');
+document.getElementById('vals').innerHTML=V.map(v=>`<details class="val"><summary><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[v[0]]}</svg></div><div><h3>${v[1]}</h3><p>${v[2]}</p></div><span class="pl" aria-hidden="true">+</span></summary><div class="body"><div class="ex ok"><span>Так</span>${v[3]}</div><div class="ex no"><span>Не так</span>${v[4]}</div></div></details>`).join('');
 }
 </script>
 </body>
